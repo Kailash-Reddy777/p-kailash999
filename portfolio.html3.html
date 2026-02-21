@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>P. Kailash Reddy | Pirate Developer</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+        background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+        color:white;
+        overflow-x:hidden;
+    }
+
+    /* Animated floating effect */
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-15px); }
+        100% { transform: translateY(0px); }
+    }
+
+    @keyframes fadeIn {
+        from {opacity:0; transform:translateY(30px);}
+        to {opacity:1; transform:translateY(0);}
+    }
+
+    header{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        flex-direction:column;
+        text-align:center;
+        background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+    }
+
+    header h1{
+        font-size:50px;
+        color:#ffcc00;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    header h2{
+        margin-top:15px;
+        font-size:28px;
+        color:#ffffff;
+    }
+
+    .btn{
+        margin-top:25px;
+        padding:12px 25px;
+        border:none;
+        background:#ff3c00;
+        color:white;
+        font-size:18px;
+        cursor:pointer;
+        border-radius:30px;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#ffcc00;
+        color:black;
+        transform:scale(1.1);
+    }
+
+    section{
+        padding:60px 10%;
+        animation: fadeIn 1.5s ease forwards;
+    }
+
+    h3{
+        font-size:32px;
+        margin-bottom:20px;
+        color:#ffcc00;
+        text-align:center;
+    }
+
+    .card{
+        background:rgba(255,255,255,0.1);
+        padding:25px;
+        border-radius:15px;
+        backdrop-filter: blur(10px);
+        margin:20px 0;
+        transition:0.4s;
+    }
+
+    .card:hover{
+        transform:translateY(-10px);
+        background:rgba(255,255,255,0.2);
+    }
+
+    ul{
+        list-style:none;
+    }
+
+    ul li{
+        padding:8px 0;
+        font-size:18px;
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        background:#000;
+        margin-top:40px;
+    }
+
+    /* Luffy Inspired Straw Hat Circle */
+    .strawhat{
+        width:120px;
+        height:120px;
+        border-radius:50%;
+        background: radial-gradient(circle at center, #ffcc00 60%, #d62828 61%);
+        margin-bottom:20px;
+        animation: float 4s ease-in-out infinite;
+    }
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="strawhat"></div>
+    <h1>P. Kailash Reddy</h1>
+    <h2>🏴‍☠️ Software Developer | Future King of Code</h2>
+    <button class="btn" onclick="scrollToSection()">Explore My Journey</button>
+</header>
+
+<section id="about">
+    <h3>About Me</h3>
+    <div class="card">
+        <p>Hello! I'm <strong>P. Kailash Reddy</strong>, a passionate Software Developer and a B.Tech 1st Year student 
+        at <strong>Seshadri Rao Gudlavalleru Engineering College</strong> (CSE Branch).</p>
+        <p>Current CGPA: <strong>8.95</strong></p>
+        <p>Hobby: Learning DSA to become stronger like a true pirate warrior! ⚔️</p>
+    </div>
+</section>
+
+<section>
+    <h3>Skills</h3>
+    <div class="card">
+        <ul>
+            <li>⚡ C Language</li>
+            <li>⚡ Python</li>
+            <li>⚡ C++</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h3>Education</h3>
+    <div class="card">
+        <ul>
+            <li>B.Tech (CSE) – Seshadri Rao Gudlavalleru Engineering College</li>
+            <li>Intermediate – Sri Sarada Education Institution</li>
+            <li>10th Class – Navodaya High School</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h3>Contact</h3>
+    <div class="card">
+        <p>Email: palreddykailash@gmail.com</p>
+        <p>Phone: 9347926455</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 P. Kailash Reddy | Built with ❤️ and Pirate Spirit</p>
+</footer>
+
+<script>
+    function scrollToSection(){
+        document.getElementById("about").scrollIntoView({behavior:"smooth"});
+    }
+</script>
+
+</body>
+</html>
